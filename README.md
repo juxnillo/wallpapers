@@ -17,23 +17,23 @@ cd wallpapers
 
 **ANIME**
 
-![wp1](https://raw.githubusercontent.com/juxnillo/wallpapers/refs/heads/main/anime/Evangelion/asuka.png)
+![wp1](https://github.com/juxnillo/wallpapers/blob/938aab6a1d09420d138b11286cb97022a140c87a/anime/1369354.jpeg)
 
-![wp2](https://raw.githubusercontent.com/juxnillo/wallpapers/refs/heads/main/anime/One%20Piece/luffy.png)
+![wp2](https://github.com/juxnillo/wallpapers/blob/938aab6a1d09420d138b11286cb97022a140c87a/anime/HKBM9ZJW4AA2EsK.jpeg)
 
-![wp3](https://raw.githubusercontent.com/juxnillo/wallpapers/refs/heads/main/anime/Bleach/ichigo.png) 
+![wp3](https://github.com/juxnillo/wallpapers/blob/938aab6a1d09420d138b11286cb97022a140c87a/anime/MakimaRED.png) 
 
-![wp4](https://raw.githubusercontent.com/juxnillo/wallpapers/refs/heads/main/anime/Chainsaw%20Man/reze.jpg)
+![wp4](https://github.com/juxnillo/wallpapers/blob/938aab6a1d09420d138b11286cb97022a140c87a/anime/artoria_pendragon.jpg)
 
 **GAMES**
 
-![Wallpapers Banner](https://raw.githubusercontent.com/juxnillo/wallpapers/refs/heads/main/games/Honkai%20StarRail/castorice2.jpg)
+![Wallpapers Banner](https://github.com/juxnillo/wallpapers/blob/938aab6a1d09420d138b11286cb97022a140c87a/games/2.jpg)
 
-![Wallpapers Banner](https://raw.githubusercontent.com/juxnillo/wallpapers/refs/heads/main/games/Wuthering%20Waves/yinlin.jpeg)
+![Wallpapers Banner](https://github.com/juxnillo/wallpapers/blob/938aab6a1d09420d138b11286cb97022a140c87a/games/HIwiOj7aEAAWk1i.jpeg)
 
-![Wallpapers Banner](https://raw.githubusercontent.com/juxnillo/wallpapers/refs/heads/main/games/Genshin%20Impact/raidenei.png)
+![Wallpapers Banner](https://github.com/juxnillo/wallpapers/blob/938aab6a1d09420d138b11286cb97022a140c87a/games/HRNAi9cXwAERWnk.jpeg)
 
-![Wallpapers Banner](https://raw.githubusercontent.com/juxnillo/wallpapers/refs/heads/main/games/Honkai%20StarRail/sparkle.jpeg)
+![Wallpapers Banner](https://github.com/juxnillo/wallpapers/blob/938aab6a1d09420d138b11286cb97022a140c87a/games/Sif.png)
 
 **GRUVBOX**
 
@@ -57,10 +57,10 @@ cd wallpapers
 
 **VARIETY**
 
-![Wallpapers Banner](https://raw.githubusercontent.com/juxnillo/wallpapers/refs/heads/main/variety/Vocaloid/mikucrazy.jpg)
+![Wallpapers Banner](https://github.com/juxnillo/wallpapers/blob/938aab6a1d09420d138b11286cb97022a140c87a/variety/STRAY_KITTY_CLUB-teal.png)
 
-![Wallpapers Banner](https://raw.githubusercontent.com/juxnillo/wallpapers/refs/heads/main/variety/Anime%20Girls/a_woman_holding_a_sword.jpg)
+![Wallpapers Banner](https://github.com/juxnillo/wallpapers/blob/938aab6a1d09420d138b11286cb97022a140c87a/variety/USER.png)
 
-![Wallpapers Banner](https://raw.githubusercontent.com/juxnillo/wallpapers/refs/heads/main/variety/Anime%20Landscapes/a_person_standing_on_a_broken_object_in_a_field_with_a_large_white_moon.png)
+![Wallpapers Banner](https://github.com/juxnillo/wallpapers/blob/938aab6a1d09420d138b11286cb97022a140c87a/variety/cherry.jpg)
 
-![Wallpapers Banner](https://raw.githubusercontent.com/juxnillo/wallpapers/refs/heads/main/variety/Anime%20Landscapes/girlssunny.jpg)
+![Wallpapers Banner](https://github.com/juxnillo/wallpapers/blob/938aab6a1d09420d138b11286cb97022a140c87a/variety/smoking.png)
